@@ -1,0 +1,14 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+main
+quadratic
+
+# Debug / IDE artifacts
+*.dSYM/
+*.pdb
+.vscode/
+.vs/
