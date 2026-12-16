@@ -3,12 +3,7 @@
 *.obj
 *.exe
 *.out
-*.app
 main
-quadratic
 
-# Debug / IDE artifacts
-*.dSYM/
-*.pdb
+# IDE files
 .vscode/
-.vs/
